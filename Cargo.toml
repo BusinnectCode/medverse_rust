@@ -1,0 +1,17 @@
+[package]
+name = "medverse"
+version = "0.0.1"
+edition = "2021"
+description = "Medverse SDK for Rust: posts, comments, votes, published blog articles, group messages and outbound webhooks."
+license = "MIT"
+homepage = "https://docs.medverse.com/developers/api/"
+repository = "https://github.com/BusinnectCode/medverse_rust"
+readme = "README.md"
+keywords = ["medverse", "sdk", "api"]
+categories = ["api-bindings"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = "2"
+urlencoding = "2"
